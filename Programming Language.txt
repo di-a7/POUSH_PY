@@ -1,0 +1,26 @@
+Programming Language:
+communication medium
+multiple: C, C++
+
+Types of PL:
+- Complied: 
+- Interpreted:
+
+Python: programming language, interpreted
+
+Syntax: set of rules,
+statements: lines/ block of codes
+types: 
+- single lined
+- multi lines
+
+keywords: pre defined word, specific tasks
+
+Identifies: user defined word, eg: function name, variable name, class name
+
+Convensions of Identifiers:
+- space cant be used
+- can not start with digit
+- special char cant not be included except(_)
+- case sensitive (abc is not ABC) 
+- keywords can not be used 

@@ -1,0 +1,46 @@
+# GIT: Version Control System
+- tracking file/folder - create, edit, delete - user - data ,time
+- branchs : sperate workspace
+- Merge 
+
+
+# start tracking
+git init
+
+# add to git
+git add file_name       #[to add single file]
+git add .               #[to add multiple files]
+
+# commit to git
+git commit -m "meaningful message"
+
+# previous commit 
+git log
+
+# current state
+git status
+
+# to see all the branch 
+git branch
+
+# change the branch name 
+git branch -M updated_branch_name
+
+# create new branch
+git branch new_branch_name
+
+# switch branch
+git checkout branch_name
+git switch branch_name
+
+# merge branch
+git merge branch_name
+
+# send from device to github 
+git push -u origin branch_name      [first branch]
+git push origin branch_name 
+
+# get changes for github to device
+git pull
+
+# add git in poush folder
